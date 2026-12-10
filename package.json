@@ -1,0 +1,32 @@
+{
+  "name": "cookiecheck",
+  "version": "0.1.0",
+  "description": "Audit Set-Cookie headers offline: missing Secure/HttpOnly/SameSite, overly broad Domain/Path, session cookies without expiry policy",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "cookiecheck": "bin/cookiecheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "cookies",
+    "set-cookie",
+    "security",
+    "headers",
+    "web",
+    "linter"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}

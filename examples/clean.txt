@@ -1,0 +1,2 @@
+sessionid=abc123; Path=/; Secure; HttpOnly; SameSite=Lax
+pref=theme-light; Path=/; SameSite=Lax
